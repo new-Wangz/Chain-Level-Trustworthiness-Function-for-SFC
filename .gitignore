@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Outputs
+outputs/
+*.png
+*.csv
+
+# OS
+.DS_Store

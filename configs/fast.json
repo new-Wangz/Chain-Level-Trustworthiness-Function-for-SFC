@@ -1,0 +1,77 @@
+{
+  "common": {
+    "outdir": "outputs",
+    "seed": 0,
+    "L": "5,10",
+    "r": "0,0.2,0.4",
+    "alpha_len": 0.02,
+    "W_V": 0.6,
+    "W_E": 0.3,
+    "W_S": 0.1
+  },
+  "validity": {
+    "repeats": 300
+  },
+  "robustness": {
+    "repeats": 300
+  },
+  "decision": {
+    "trials": 200,
+    "K": 10
+  },
+  "ablation": {
+    "L": 10,
+    "r": 0.2,
+    "repeats": 800
+  },
+  "all": {
+    "repeats": 2000,
+    "trials": 1000,
+    "K": 10,
+    "ablation_L": 10,
+    "ablation_r": 0.2,
+    "ablation_repeats": 5000
+  },
+  "model_params": {
+    "w_att": 0.5,
+    "w_vul": 0.25,
+    "w_beh": 0.25,
+    "gamma_d": 2.0,
+    "gamma_p": 8.0,
+    "gamma_q": 2.0,
+    "tau_pot_bad": 0.7,
+    "n_pkt": 60,
+    "d_beta": [
+      2,
+      25
+    ],
+    "p_beta": [
+      1,
+      60
+    ],
+    "q_beta": [
+      2,
+      25
+    ],
+    "pot_beta": [
+      25,
+      2
+    ],
+    "risk_beta": [
+      2,
+      8
+    ],
+    "link_add_d": [
+      0.15,
+      0.55
+    ],
+    "link_add_p": [
+      0.05,
+      0.3
+    ],
+    "link_add_q": [
+      0.15,
+      0.55
+    ]
+  }
+}
